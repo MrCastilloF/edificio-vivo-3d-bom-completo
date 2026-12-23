@@ -1,0 +1,24 @@
+{
+  "nombre": "Edificio conectado — maqueta conceptual de cuatro niveles",
+  "version": "1.0",
+  "cliente": "Caso confidencial · anonimizado",
+  "unidades": "metros (1 unidad = 1 m; maqueta ilustrativa)",
+  "niveles": [
+    { "id": 1, "src": "NIVEL_01", "nombre": "Núcleo técnico y acceso", "corto": "MDF", "rol": "Perímetro FortiGate-120G HA + núcleo 2× FortiSwitch-348G" },
+    { "id": 2, "src": "NIVEL_02", "nombre": "Administración y operaciones", "corto": "Piso 1", "rol": "FS-148F-A + 3× FortiAP-241K (sin PoE local: GPI-145)" },
+    { "id": 3, "src": "NIVEL_05", "nombre": "Creación y auditorio", "corto": "Piso 2", "rol": "FS-148F-B + FS-124G-FPOE + 3× FortiAP-241K (PoE 802.3at)" },
+    { "id": 4, "src": "NIVEL_06", "nombre": "Dirección y terraza", "corto": "Piso 3", "rol": "FS-148F-C + 3× FortiAP-241K (sin PoE local: GPI-145)" }
+  ],
+  "geometria": {
+    "ancho": 15.6,
+    "fondo": 9.6,
+    "altura_entre_pisos": 3.38,
+    "base_y": 0.18,
+    "mallas_pisos": 85,
+    "poligonos_aproximados_pisos": 32692,
+    "fuente_glb": "assets/modelo/edificio.glb",
+    "control_arquitectonico_en_el_visor": "El GLB fuente contiene 6 módulos. El visor recompone una nueva torre de 4 niveles usando NIVEL_01, NIVEL_02, NIVEL_05 y NIVEL_06; los niveles 03 y 04 no se muestran y el FortiGate-100F fuente se retira."
+  },
+  "datos": "BOM v1.0 vigente (12 meses) curado en datos.js: 9 líneas · 17 equipos activos · 32 unidades · 9 AP.",
+  "nota": "Maqueta conceptual e ilustrativa. Niveles, ubicación de equipos, ambientación, cableado y flujos no corresponden a planos reales ni a un levantamiento del cliente. Sin precios."
+}
