@@ -127,6 +127,8 @@ Debe servirse por HTTP, no con doble clic `file://` (el navegador bloquea módul
 El sitio es **estático, sin backend, sin CDN, sin analítica y sin build obligatorio**. GitHub Pages lo
 publica directamente desde la **rama `main`**, raíz del repositorio (`.nojekyll` incluido). No hay
 secretos ni compilación remota.
+Cada push a `main` dispara el workflow **«Verificar integridad»** (`.github/workflows/verify.yml`),
+que ejecuta `npm run verify` en GitHub Actions con Node 22.
 
 ```bash
 npm run verify      # integridad de archivos, datos, GLB y ausencia de recursos remotos
