@@ -118,7 +118,7 @@ Debe servirse por HTTP, no con doble clic `file://` (el navegador bloquea módul
 - Postproceso con `EffectComposer`, `RenderPass`, `UnrealBloomPass` y `OutputPass`.
 - Los flujos de acceso viven como objetos hijos de cada piso (se mueven al separar capas). El backbone
   se recalcula entre switches de piso y los 348G del MDF; la nube usa una curva Bézier local.
-- Rendimiento en Edge 159 headless con GPU: **~58 fps estables** a 1440×900, ~228 llamadas de dibujo y
+- Rendimiento en Edge 159 headless con GPU: **entre ~50 y 58 fps** a 1440×900, ~228 llamadas de dibujo y
   ~69 222 triángulos (incluye postproceso) en la vista de portada; móvil 390×844 sin scroll horizontal.
   El rendimiento real depende de la GPU del equipo.
 
@@ -163,6 +163,6 @@ La URL se actualiza automáticamente con cada push.
 - QA real con **Edge 159 headless + CDP** a 1440×900 y 390×844: 0 errores JS, 0 errores de consola, 0
   peticiones fallidas, 6 etapas, 4 pisos, 9 filas de BOM; slider, toggles, teclado, hotspot MDF,
   autoplay/pausa, modal BOM y móvil comprobados.
-- Capturas reales en `assets/capturas/`.
+- Capturas reales en `assets/capturas/` y resultados en `assets/capturas/qa.json`.
 
 ![Recorrido por etapas](assets/capturas/contact-sheet.png)

@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-23",
+  "privacidad": "Caso anonimizado; sin nombre de cliente, contactos ni precios",
+  "navegador": "Microsoft Edge 159.0.4402.78 headless con GPU · CDP",
+  "url_publicada": "https://mrcastillof.github.io/edificio-vivo-3d-bom-completo/",
+  "verificacion_estatica": { "comando": "npm run verify", "checks_ok": 78, "fallos": 0 },
+  "qa_local": {
+    "ok": true, "checks_ok": 23, "checks_total": 23, "fallos": 0,
+    "errores_js": 0, "errores_consola": 0, "peticiones_fallidas": 0,
+    "viewport_escritorio": "1440x900", "viewport_movil": "390x844",
+    "floors": 4, "stages": 6, "bom_rows": 9,
+    "network": { "nodes": 17, "aps": 9, "accessFlows": 9, "backbone": 4 },
+    "interacciones_verificadas": ["seleccion de piso por clic real", "slider de separacion", "toggle Capa de red", "toggle Flujos de datos", "toggle Fachada de vidrio", "teclado 6", "Escape reset", "modal BOM abrir/cerrar", "hotspot MDF", "autoplay avanza", "pausa detiene", "movil sin scroll horizontal"],
+    "recursos_remotos": 0
+  },
+  "qa_live_github_pages": {
+    "ok": true, "carga_ready": true, "errores_js": 0, "errores_consola": 0, "peticiones_fallidas": 0,
+    "etapas_probadas": [2, 4], "bom_modal_filas": 9, "movil_sin_desborde": true,
+    "archivos_identicos_al_build_local": ["index.html", "styles.css", "app.js", "datos.js", "assets/modelo/edificio.glb", "assets/modelo/edificio.json", "assets/capturas/01-hero.png"]
+  },
+  "rendimiento": { "fps_estable_portada": 52, "rango_observado": "50 a 58 fps", "llamadas_dibujo": 228, "triangulos": 69222, "geometries": 191, "textures": 27 },
+  "capturas": ["01-hero.png", "02-niveles.png", "03-perimetro.png", "04-nucleo.png", "05-borde.png", "06-bom.png", "07-bom-modal.png", "08-piso2.png", "09-mobile.png", "contact-sheet.png"]
+}
